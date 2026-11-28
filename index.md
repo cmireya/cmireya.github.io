@@ -151,17 +151,19 @@ For Milestone II, I created a guide explaining how I created my e-portfolio.
 
 **[This is How I Created My GitHub E-Portfolio](/eportfolio_subpage/)**
 
-### OM 620 – Transportation Cost Estimation and Forecasting
 
-This project focuses on analyzing historical transportation
-data to better understand how invoice delays and transportation
-costs impact on financial reporting periods.
+### Inventory Analysis and Safety Stock Optimization
 
-The purpose of this focus is to use visualizations and analytical
-techniques to get more accurate transportation cost estimations 
-and to better forecast future periods potential transportation costs.
+As part of my OM 620 coursework, I used historical transaction data using Python to explore data cleaning, data transformation, and inventory management.
 
-**Tools Used:** Python, Pandas, Plotnine, Jupyter Notebook,
-and GitHub.
+The project focuses on calculating safety stock requirements
+at different service levels to support more informed inventory
+planning and business decision-making.
 
-**[View My Transportation Cost Analysis Project](/om620_project/)**
+**Tools Used:** Python, Pandas, NumPy, Jupyter Notebook,
+Visual Studio Code, and GitHub.
+
+**[View My Inventory Analysis and Safety Stock Project](/inventory_analysis/)**
+
+
+

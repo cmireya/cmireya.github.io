@@ -150,3 +150,18 @@ For Milestone II, I created a guide explaining how I created my e-portfolio.
 **Tools Used:** GitHub, GitHub Desktop, Visual Studio Code, Markdown, and Jekyll.
 
 **[This is How I Created My GitHub E-Portfolio](/eportfolio_subpage/)**
+
+### OM 620 – Transportation Cost Estimation and Forecasting
+
+This project focuses on analyzing historical transportation
+data to better understand how invoice delays and transportation
+costs impact on financial reporting periods.
+
+The purpose of this focus is to use visualizations and analytical
+techniques to get more accurate transportation cost estimations 
+and to better forecast future periods potential transportation costs.
+
+**Tools Used:** Python, Pandas, Plotnine, Jupyter Notebook,
+and GitHub.
+
+**[View My Transportation Cost Analysis Project](/om620_project/)**

@@ -232,7 +232,7 @@ The complete project, including the combined Jupyter Notebook, data files, Pytho
 
 **[View the Complete GitHub Repository](https://github.com/cmireya/OM620-Inventory-Analysis)**
 
-**[View the Combined Jupyter Notebook](https://github.com/cmireya/OM620-Inventory-Analysis/blob/main/notebooks/inventory_analysis.ipynb)**
+**[View the Combined Jupyter Notebook](https://github.com/cmireya/OM620-Inventory-Analysis/notebooks/inventory_analysis.ipynb)**
 
 ## References
 

@@ -101,37 +101,27 @@ The results demonstrate the importance of preparing and filtering data based on 
 
 The second assignment expanded on the data preparation completed in Assignment 1 by focusing on inventory management and safety stock estimation.
 
-For this portion of the project, the analysis focused on all Make to Stock (MTS) transactions, regardless of inventory type.
+Unlike the final analysis in Assignment 1, this assignment includes all Make to Stock (MTS) transactions, regardless of inventory type.
 
-### SKU-Level Descriptive Statistics
+### Data Transformation
 
-The data was grouped by SKU to calculate descriptive statistics, including:
+The inventory transactions were grouped by SKU to calculate descriptive statistics, including:
 
 - Average order quantity
 - Average lead time
-- Minimum and maximum order quantities
+- Minimum order quantity
+- Maximum order quantity
 - Median order quantity
 - Variance
 - Standard deviation
 
-These statistics were used as inputs for calculating safety stock requirements.
+These statistics provided the necessary inputs for calculating safety stock requirements.
 
 ### Safety Stock Calculation
 
-Safety stock is additional inventory maintained to help reduce the risk of stockouts caused by uncertainty in demand.
+Safety stock represents additional inventory maintained to help reduce the risk of stockouts caused by uncertainty in demand.
 
-The following formula was used to calculate safety stock:
-
-**SS = z<sub>α</sub> × σ<sub>D</sub> × √L**
-
-Where:
-
-- **SS:** Safety stock
-- **z<sub>α</sub>:** Z-score associated with the desired service level
-- **σ<sub>D</sub>:** Standard deviation of demand
-- **L:** Lead time
-
-Safety stock requirements were calculated at three different service levels:
+Safety stock was calculated at three different service levels:
 
 - 75% service level
 - 90% service level
@@ -150,57 +140,40 @@ At the 95% service level, the following results were identified:
 | SKU with lowest safety stock | 16A11D4A |
 | Average safety stock (truncated) | 118 units |
 
-### Comparison of Service Levels
+The following table compares the safety stock requirements of the two identified SKUs across the three service levels.
 
 | SKU | 75% | 90% | 95% |
 |---|---:|---:|---:|
 | 7D640DC9 | 148 | 281 | 361 |
 | 16A11D4A | 12 | 24 | 31 |
 
-The results demonstrate that increasing the desired service level increases the amount of safety stock required.
-
-Additionally, the difference between the two SKUs illustrates how demand variability and lead time can influence inventory requirements.
-
-## Additional Analysis: Empirical Quantiles
-
-As part of the optional side quest in Assignment 2, I explored empirical quantiles as an alternative approach to calculating safety stock.
-
-The traditional safety stock calculation assumes that demand follows a normal distribution. However, this assumption may not accurately represent the demand patterns of every product.
-
-By calculating empirical quantiles at the 75th, 90th, and 95th percentiles, I explored how alternative statistical assumptions can influence safety stock estimates.
-
-This additional analysis allowed me to expand my understanding of probability distributions and their applications in inventory management.
+The results demonstrate that higher service levels require additional safety stock. They also show that safety stock requirements vary across products, depending on demand variability and lead time.
 
 ## Business Implications
 
-The findings from this project demonstrate how business analytics can support inventory management decisions.
+The findings from this project demonstrate how data analytics can support inventory management decisions.
 
-Potential business applications include:
+Understanding demand variability, lead times, and service levels can help businesses:
 
-- Identifying products that may require additional safety stock.
-- Evaluating inventory requirements at different service levels.
-- Reducing the potential risk of inventory shortages.
-- Supporting inventory planning across manufacturing sites.
-- Balancing customer demand with inventory holding costs.
-
-These findings provide a foundation for further analysis and the development of more informed inventory management strategies.
+- Identify products that may require additional inventory.
+- Evaluate inventory requirements at different service levels.
+- Reduce the potential risk of running out of inventory.
+- Finding a balance between product availability and inventory costs.
 
 ## Limitations
 
-Although the analysis provides useful insights, several limitations should be considered:
+Although this analysis provides useful insights, several limitations should be considered:
 
-- Historical order quantities were used as a proxy for demand.
-- The traditional safety stock calculation assumes normally distributed demand.
-- The Unknown SKU category does not represent an individually identified product.
-- Safety stock quantities were truncated to integers rather than rounded up.
-- The empirical quantile approach was exploratory.
-- Inventory holding costs and actual stockout costs were not evaluated.
+- Historical order quantity is used as a proxy for demand.
+- The traditional safety stock formula assumes normally distributed demand.
+- Safety stock values were converted to integers through truncation. In practice, rounding up may be more appropriate.
+- The empirical quantile approach is exploratory and has not been validated against actual lead-time demand.
 
 ## Tools and Technologies
 
-Throughout this project, I used the following tools:
+The following tools and technologies were used throughout this project:
 
-| Tool | Application |
+| Tool | Purpose |
 |---|---|
 | Python | Data analysis and statistical calculations |
 | Pandas | Data cleaning and transformation |
@@ -208,31 +181,50 @@ Throughout this project, I used the following tools:
 | Jupyter Notebook | Code execution and documentation |
 | Visual Studio Code | Code development |
 | GitHub | Version control and project documentation |
-| Markdown | Communicating analytical findings |
 
-## Skills Developed
+## Repository Structure
 
-Through the completion of these assignments, I strengthened my skills in:
+The repository is organized as follows:
 
-- Data cleaning and preparation
-- Exploratory data analysis
-- Data transformation
-- Statistical analysis
-- Inventory management analytics
-- Python programming
-- Analytical problem-solving
-- Technical documentation
-- Communicating business findings
+```text
+OM620-Inventory-Analysis/
+│
+├── README.md
+│
+├── data/
+│   ├── meta_data.csv
+│   └── transaction_data.csv
+│
+└── notebooks/
+    └── inventory_analysis.ipynb
+```
+
+## How to Access the Analysis
+
+The complete analysis, including Python code, Markdown explanations, calculations, and results, is available in the combined Jupyter Notebook.
+
+[View the Inventory Analysis Notebook](./notebooks/inventory_analysis.ipynb)
+
+To reproduce the analysis locally:
+
+1. Clone or download this repository.
+2. Ensure that Python and Jupyter Notebook are installed.
+3. Install the required Python packages:
+
+   ```bash
+   pip install pandas numpy jupyter
+   ```
+
+4. Open `inventory_analysis.ipynb` from the notebooks folder.
+5. Run all cells in sequential order.
 
 ## Conclusion
 
-This project provided me with an opportunity to apply the concepts learned in OM 620 to an inventory management problem.
+Through these assignments, I developed a better understanding of how Python can be used to transform raw business data into meaningful information.
 
-Assignment 1 established the foundation for the analysis by focusing on data cleaning and exploration. Assignment 2 expanded on this foundation by applying statistical methods to calculate safety stock requirements.
+Assignment 1 established the foundation for the analysis by focusing on data cleaning, preparation, and exploration. Assignment 2 expanded on this foundation by applying statistical methods to estimate safety stock requirements. Combining these assignments demonstrates the importance of data quality, statistical analysis, and business knowledge when developing analytical solutions to inventory management problems.
 
-By combining both assignments and incorporating instructor feedback, I was able to improve my analysis while developing a stronger understanding of how data analytics can support business decision-making.
-
-This project demonstrates my ability to transform raw data into meaningful information and communicate analytical findings in a structured and reproducible manner.
+This project also helped me incorporate feedback, improve existing analysis, and communicate analytical findings through coding.
 
 ## Project Repository
 

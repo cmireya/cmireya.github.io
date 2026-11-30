@@ -203,7 +203,7 @@ OM620-Inventory-Analysis/
 
 The complete analysis, including Python code, Markdown explanations, calculations, and results, is available in the combined Jupyter Notebook.
 
-[View the Inventory Analysis Notebook](./notebooks/inventory_analysis.ipynb)
+[View the Inventory Analysis Notebook](https://github.com/cmireya/OM620-Inventory-Analysis/blob/main/notebooks/inventory_analysis.ipynb)
 
 To reproduce the analysis locally:
 

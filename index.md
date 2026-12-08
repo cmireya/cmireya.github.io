@@ -163,7 +163,7 @@ planning and business decision-making.
 **Tools Used:** Python, Pandas, NumPy, Jupyter Notebook,
 Visual Studio Code, and GitHub.
 
-**[View My Inventory Analysis and Safety Stock Project](https://github.com/cmireya/OM620-Inventory-Analysis/blob/main/notebooks/inventory_analysis.ipynb)**
+**[View My Inventory Analysis and Safety Stock Project](/om620_project)**
 
 
 

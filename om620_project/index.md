@@ -187,7 +187,7 @@ The following tools and technologies were used throughout this project:
 The repository is organized as follows:
 
 ```text
-OM620-Inventory-Analysis/
+om620_project/
 │
 ├── README.md
 │
@@ -203,7 +203,7 @@ OM620-Inventory-Analysis/
 
 The complete analysis, including Python code, Markdown explanations, calculations, and results, is available in the combined Jupyter Notebook.
 
-[View the Inventory Analysis Notebook](https://github.com/cmireya/OM620-Inventory-Analysis/blob/main/notebooks/inventory_analysis.ipynb)
+[View the Inventory Analysis Notebook](/notebooks/inventory_analysis.ipynb)
 
 To reproduce the analysis locally:
 
@@ -230,9 +230,9 @@ This project also helped me incorporate feedback, improve existing analysis, and
 
 The complete project, including the combined Jupyter Notebook, data files, Python code, calculations, and additional documentation, is available in my GitHub repository.
 
-**[View the Complete GitHub Repository](https://github.com/cmireya/OM620-Inventory-Analysis)**
+**[View the Complete GitHub Repository](https://github.com/cmireya/om620_project)**
 
-**[View the Combined Jupyter Notebook](https://github.com/cmireya/OM620-Inventory-Analysis/notebooks/inventory_analysis.ipynb)**
+**[View the Combined Jupyter Notebook](/notebooks/inventory_analysis.ipynb)**
 
 ## References
 

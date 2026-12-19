@@ -20,6 +20,50 @@ I am bilingual in English and Spanish.
 
 ---
 
+## Current Projects
+
+### Business Analytics Projects
+
+- Developing data analysis projects using **Python and pandas** to clean, transform, and analyze datasets.
+- Building and evaluating **machine learning models** using Python to analyze and predict outcomes.
+- Applying **data visualization and statistical analysis** techniques to identify trends and patterns.
+- Using **Excel and Python** to organize and analyze data.
+- Applying business analytics concepts to real-world business problems, including **staffing, forecasting, customer analysis, and decision-making models**.
+- Using **GitHub** to manage, document, and showcase code.
+
+### GitHub E-Portfolio Project
+
+I created a professional e-portfolio.
+
+For Milestone II, I created a guide explaining how I created my e-portfolio.
+
+**Tools Used:** GitHub, GitHub Desktop, Visual Studio Code, Markdown, and Jekyll.
+
+**[This is How I Created My GitHub E-Portfolio](/eportfolio_subpage/)**
+
+
+### Inventory Analysis and Safety Stock Optimization
+
+As part of my OM 620 coursework, I used historical transaction data using Python to explore data cleaning, data transformation, and inventory management.
+
+The project focuses on calculating safety stock requirements
+at different service levels to support more informed inventory
+planning and business decision-making.
+
+**Tools Used:** Python, Pandas, NumPy, Jupyter Notebook,
+Visual Studio Code, and GitHub.
+
+
+### Transportation Cost Estimation and Forecasting
+
+This project explores historical transportation expenses, invoice delays, and seasonal cost patterns using Python and Microsoft Power BI. It demonstrates how visual storytelling, exploratory data analysis, and interactive dashboards can support financial planning and operational decision-making.
+
+**Tools:** Python, Pandas, Plotnine, Power BI, Power Query, and DAX.
+
+[View Project](./transportation-cost-analysis/) | [GitHub Repository](https://github.com/cmireya/OM621-Advanced-Visual-Analytics)
+
+---
+
 ## Education
 
 ### California State University San Marcos (CSUSM)
@@ -130,47 +174,6 @@ I am bilingual in English and Spanish.
 
 ---
 
-## Current Projects
-
-### Business Analytics Projects
-
-- Developing data analysis projects using **Python and pandas** to clean, transform, and analyze datasets.
-- Building and evaluating **machine learning models** using Python to analyze and predict outcomes.
-- Applying **data visualization and statistical analysis** techniques to identify trends and patterns.
-- Using **Excel and Python** to organize and analyze data.
-- Applying business analytics concepts to real-world business problems, including **staffing, forecasting, customer analysis, and decision-making models**.
-- Using **GitHub** to manage, document, and showcase code.
-
-### GitHub E-Portfolio Project
-
-I created a professional e-portfolio.
-
-For Milestone II, I created a guide explaining how I created my e-portfolio.
-
-**Tools Used:** GitHub, GitHub Desktop, Visual Studio Code, Markdown, and Jekyll.
-
-**[This is How I Created My GitHub E-Portfolio](/eportfolio_subpage/)**
-
-
-### Inventory Analysis and Safety Stock Optimization
-
-As part of my OM 620 coursework, I used historical transaction data using Python to explore data cleaning, data transformation, and inventory management.
-
-The project focuses on calculating safety stock requirements
-at different service levels to support more informed inventory
-planning and business decision-making.
-
-**Tools Used:** Python, Pandas, NumPy, Jupyter Notebook,
-Visual Studio Code, and GitHub.
-
-
-### Transportation Cost Estimation and Forecasting
-
-This project explores historical transportation expenses, invoice delays, and seasonal cost patterns using Python and Microsoft Power BI. It demonstrates how visual storytelling, exploratory data analysis, and interactive dashboards can support financial planning and operational decision-making.
-
-**Tools:** Python, Pandas, Plotnine, Power BI, Power Query, and DAX.
-
-[View Project](./transportation-cost-analysis/) | [GitHub Repository](https://github.com/cmireya/OM621-Advanced-Visual-Analytics)
 
 **[View My Inventory Analysis and Safety Stock Project](/om620_project)**
 

@@ -163,6 +163,15 @@ planning and business decision-making.
 **Tools Used:** Python, Pandas, NumPy, Jupyter Notebook,
 Visual Studio Code, and GitHub.
 
+
+### Transportation Cost Estimation and Forecasting
+
+This project explores historical transportation expenses, invoice delays, and seasonal cost patterns using Python and Microsoft Power BI. It demonstrates how visual storytelling, exploratory data analysis, and interactive dashboards can support financial planning and operational decision-making.
+
+**Tools:** Python, Pandas, Plotnine, Power BI, Power Query, and DAX.
+
+[View Project](./transportation-cost-analysis/) | [GitHub Repository](https://github.com/cmireya/OM621-Advanced-Visual-Analytics)
+
 **[View My Inventory Analysis and Safety Stock Project](/om620_project)**
 
 
